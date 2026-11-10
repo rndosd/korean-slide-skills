@@ -106,7 +106,7 @@
 | `l-section` (+`dark`) | 장 구분 | `p.l-section-num` `h1` `p.k-sub` |
 | 차례 | 차례·순서 | `h2` + `.l-agenda` > `div`(`p.k-num` + `p`) 4–6개(2열) |
 | 큰 숫자 | 핵심 수치 1–3개 | `h2` + `.k-row.l-stats` > `.l-stat`(`p.l-value` `p.l-stat-label`). 칸 폭은 같고 3칸·4칸이면 숫자가 자동으로 작아진다. 강조 `.l-stat.k-mine` |
-| 막대그래프 | 항목별 비교 | `h2` + `.l-bars` > `.l-bar style="--value:72"`(`p.bar-value` + `div.l-bar-fill`) + `.l-bar-labels` > `p`. 강조 막대 `.l-bar.k-mine` |
+| 막대그래프 | 항목별 비교 | `h2` + `.l-bars` > `.l-bar style="--value:72"`(`p.bar-value` + `div.l-bar-fill` + `p.bar-label` 이름). 강조 막대 `.l-bar.k-mine` |
 | 일정·연혁 | 시간 순서 | `h2` + `.l-timeline` > `.l-event`(`p.l-when` + `p`) 3–5개. 강조 `.l-event.k-mine` |
 | 단계 흐름 | 절차·과정 | `h2` + `.l-process` > `.l-stage`(`p.k-num` `h3` `p`) 3–4개, 사이 화살표 자동. 강조 `.l-stage.k-mine` |
 | `l-split` | 사진 + 설명 | `img.l-photo`(또는 자리 `div.l-photo` > `p`) + `div`(`p.eyebrow` `h2` `p`…) |
@@ -114,7 +114,7 @@
 | 사람 소개 | 담당·역할 | `h2` + `.l-people` > `.l-person`(`p.l-avatar` `p.l-name` `p.l-role`) 최대 4명 |
 | `l-closing` (+`dark`) | 감사 인사·연락처 | `h1` `p.k-sub` + `.l-contact` > `p` |
 
-막대그래프의 `--value`는 0–100(높이 300px 기준)이다. 백분율이 아닌 값은 가장 큰 값을 100으로 환산해 `--value`에 쓰고 `p.bar-value`에는 실제 값을 쓴다. 편집기에서 숫자를 고치면 `--value`도 그 숫자로 바뀌므로, 환산한 그래프는 편집 뒤 높이를 확인한다.
+막대그래프의 `--value`에는 실제 값을 그대로 쓴다. 가장 큰 막대가 칸 높이를 채우도록 자동으로 맞춰지므로 환산하지 않는다. 편집기에서 숫자를 고치면 높이도 다시 맞춰진다. 0–100 눈금 그대로 보여야 하면(달성률처럼 100이 기준인 값) `.l-bars`에 `data-scale="100"`을 붙인다. 막대 아래에 주석(`p.k-note`)까지 넣으면 아래 여백을 넘기 쉬우니 주석은 제목 위 꼬리표나 발표자 메모로 옮긴다.
 
 ## 분량 기준
 

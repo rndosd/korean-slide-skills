@@ -12,6 +12,17 @@
   const stage = document.querySelector('deck-stage');
   if (!stage) return;
   const slides = () => [...stage.children].filter((el) => el.tagName === 'SECTION');
+
+  // Bar charts: the tallest bar fills the chart, so real values (34, 22, 17) need no manual rescaling.
+  const fitBars = (chart) => {
+    if (chart.dataset.scale === '100') return;
+    const max = Math.max(0, ...[...chart.querySelectorAll('.l-bar')].map((b) => parseFloat(b.style.getPropertyValue('--value')) || 0));
+    if (max > 0 && chart.style.getPropertyValue('--max') !== String(max)) chart.style.setProperty('--max', max);
+  };
+  stage.querySelectorAll('.l-bars').forEach(fitBars);
+  new MutationObserver((list) => {
+    for (const m of list) if (m.target.classList && m.target.classList.contains('l-bar')) { const c = m.target.closest('.l-bars'); if (c) fitBars(c); }
+  }).observe(stage, { subtree: true, attributes: true, attributeFilter: ['style'] });
   const notesOf = (s) => {
     const a = s && s.querySelector('aside.notes,aside[data-teacher-note]');
     return a ? a.textContent.trim() : '';
