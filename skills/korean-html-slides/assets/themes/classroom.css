@@ -1,0 +1,113 @@
+/* 수업용 장 틀(k-*). 색·글꼴은 테마 변수만 쓴다. 작성 좌표 1440×810, 교실에서 읽는 본문 36–40px. */
+.page{background:var(--bg);color:var(--ink);font-family:var(--font-body)}
+.page.dark{background:var(--dark-bg);color:var(--dark-ink)}
+.page :is(h1,h2,h3){font-family:var(--font-title);font-weight:var(--title-weight)}
+.page h2{font-size:60px;line-height:1.3}
+.page p{font-size:36px;line-height:1.5;text-wrap:pretty}
+/* 제목·큰 문장은 줄 길이를 고르게 나눠 마지막 줄에 한두 낱말만 남지 않게 한다. */
+.page :is(h1,h2,h3,.k-question,.k-def,.k-big,.k-line,.k-label,.l-quote-text){text-wrap:balance}
+.page .eyebrow{font-size:30px;color:var(--accent);margin-bottom:14px}
+.page.dark .eyebrow{color:var(--dark-soft)}
+.page .k-soft{color:var(--ink-soft)}
+.page.dark .k-soft{color:var(--dark-soft)}
+
+/* 화면 채우기: 제목 묶음은 위에 두고 본문 묶음을 남은 공간의 세로 가운데에 놓는다.
+   표지·장 구분·사진·인용·마무리처럼 자체 배치가 있는 장은 제외한다. 줄어들지 않게 해서 넘치면 deckCheck가 잡게 한다. */
+.page:not(.k-cover,.l-section,.l-split,.l-full,.l-quote,.l-closing){display:flex;flex-direction:column}
+.page:not(.k-cover,.l-section,.l-split,.l-full,.l-quote,.l-closing)>*{flex-shrink:0}
+.page:not(.k-cover,.l-section,.l-split,.l-full,.l-quote,.l-closing)>:is(h2,.eyebrow,.k-question,.k-think,.k-def,.k-def-note,.k-chips)+:not(h2,.eyebrow,.k-question,.k-think,.k-def,.k-def-note,.k-chips){margin-top:auto}
+.page:not(.k-cover,.l-section,.l-split,.l-full,.l-quote,.l-closing)>:last-child:not(h2,.eyebrow,.k-question,.k-think,.k-def,.k-def-note,.k-chips){margin-bottom:auto}
+.page>:is(h2,.k-question,.k-think,.k-def-note,.k-chips):has(+:not(h2,.eyebrow,.k-question,.k-think,.k-def,.k-def-note,.k-chips)){margin-bottom:28px}
+
+.page .k-row{display:flex;gap:28px;align-items:stretch}
+.page .k-row>*{flex:1}
+.page .k-card{background:var(--bg-alt);border:3px solid var(--line);border-radius:24px;padding:36px 36px;display:grid;gap:12px;align-content:start}
+.page.dark .k-card{background:var(--dark-alt);border-color:transparent}
+.page .k-card h3{font-size:48px;line-height:1.3}
+.page.dark .k-card h3{color:var(--dark-soft)}
+/* 강조 카드: 순서가 아니라 내용으로 고른 칸에만 .k-mine을 붙인다. */
+.page:not(.dark) .k-card.k-mine{background:var(--highlight);outline:4px solid var(--answer);outline-offset:-4px}
+.page .k-num{width:76px;height:76px;border-radius:50%;background:var(--focus);color:var(--on-focus);display:grid;place-items:center;font-family:var(--font-title);font-weight:var(--title-weight);font-size:40px;line-height:1;flex:none}
+.page .k-answer{margin-top:28px;background:var(--answer);color:var(--on-answer);border-radius:24px;padding:28px 38px;display:grid;gap:6px}
+.page .k-answer .k-label{font-family:var(--font-title);font-weight:var(--title-weight);font-size:64px;line-height:1.25}
+.page .k-answer p{font-size:38px}
+
+/* 표지 */
+.page.k-cover{display:flex;flex-direction:column;justify-content:center;padding:0 110px}
+.page.k-cover h1{font-size:96px;line-height:1.2}
+.page.k-cover .k-sub{font-size:44px;margin-top:24px;color:var(--ink-soft)}
+.page.dark.k-cover .k-sub{color:var(--dark-soft)}
+.page.k-cover .k-meta{font-size:32px;margin-top:48px;color:var(--ink-soft)}
+.page.dark.k-cover .k-meta{color:var(--dark-soft)}
+
+/* 학습 목표·오늘 할 일: 번호 단계 */
+/* 단계 묶음은 가장 긴 줄에 맞춘 폭으로 왼쪽 정렬한다. 짧은 문장을 화면 폭 전체 막대에 넣지 않는다. */
+.page .k-steps{display:grid;gap:26px;width:fit-content;min-width:62%;max-width:100%}
+.page .k-step{display:flex;gap:30px;align-items:center;background:var(--bg-alt);border-radius:20px;padding:26px 34px}
+.page.dark .k-step{background:var(--dark-alt)}
+.page .k-step p:not(.k-num){font-size:44px;line-height:1.4}
+
+/* 질문 → 답 공개, OX 퀴즈 */
+.page .k-question{font-family:var(--font-title);font-weight:var(--title-weight);font-size:64px;line-height:1.35;margin-top:18px}
+.page .k-think{margin-top:20px;font-size:36px;color:var(--ink-soft)}
+.page.dark .k-think{color:var(--dark-soft)}
+.page .k-ox{display:flex;gap:64px;justify-content:center}
+.page .k-ox p{width:190px;height:190px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-title);font-weight:var(--title-weight);font-size:110px;line-height:1;border:6px solid var(--line);background:var(--bg-alt)}
+.page .k-ox .k-o{color:var(--focus)}
+.page .k-ox .k-x{color:var(--accent)}
+
+/* 개념 + 예시 */
+.page .k-def{font-family:var(--font-title);font-weight:var(--title-weight);font-size:72px;line-height:1.3}
+.page .k-def-note{font-size:38px;margin-top:14px;color:var(--ink-soft)}
+.page.dark .k-def-note{color:var(--dark-soft)}
+
+/* 대비: 고른 것과 포기한 것, 예시와 비예시 */
+.page .k-side{border-radius:28px;padding:40px 42px;display:grid;gap:10px;align-content:start}
+.page .k-side .k-tag{font-size:32px}
+.page .k-side .k-big{font-family:var(--font-title);font-weight:var(--title-weight);font-size:60px;line-height:1.3}
+.page .k-side.k-yes{background:var(--focus);color:var(--on-focus)}
+.page .k-side.k-no{background:var(--bg-alt);border:3px dashed var(--line);color:var(--ink-soft)}
+.page.dark .k-side.k-no{background:var(--dark-alt);color:var(--dark-ink)}
+
+/* 비교표 */
+.page table{width:100%;border-collapse:collapse}
+.page :is(th,td){padding:24px 28px;text-align:left;vertical-align:top;border-bottom:2px solid var(--line)}
+.page th{font-size:32px;background:var(--dark-bg);color:var(--dark-ink);font-family:var(--font-body)}
+.page td{font-size:38px}
+.page tr.k-mine td{background:var(--highlight)}
+.page .k-note{margin-top:28px;font-size:36px}
+
+/* 활동 안내 */
+.page .k-chips{display:flex;flex-wrap:wrap;gap:16px;margin-top:24px}
+.page .k-chips p{font-size:32px;line-height:1.3;background:var(--highlight);border-radius:999px;padding:10px 28px}
+.page.dark .k-chips p{background:var(--dark-alt)}
+
+/* 문장 틀 */
+.page .k-lines{display:grid;gap:30px}
+.page .k-line{font-family:var(--font-title);font-weight:var(--title-weight);font-size:60px;line-height:1.4;background:var(--bg-alt);border-left:14px solid var(--accent);border-radius:16px;padding:28px 40px}
+.page .k-hint{font-size:36px;color:var(--ink-soft)}
+
+/* 정리: 단계와 나가기 질문이 함께 있어 조금 작게 */
+.page.k-summary .k-steps{gap:14px}
+.page.k-summary .k-step{padding:14px 30px}
+.page.k-summary .k-step p:not(.k-num){font-size:38px}
+/* 정리 장은 아래 나가기 상자와 폭을 맞춘다. */
+.page.k-summary .k-steps{width:100%}
+.page.k-summary .k-num{width:64px;height:64px;font-size:34px}
+.page .k-exit{margin-top:22px;border:3px dashed var(--line);border-radius:24px;padding:18px 32px;display:grid;gap:2px}
+.page .k-exit .k-label{font-size:30px;color:var(--accent)}
+.page.dark .k-exit .k-label{color:var(--dark-soft)}
+.page .k-exit p{font-size:36px}
+
+/* 촘촘한 장: 회의실에서 가까이 보거나 나눠 주어 혼자 읽는 자료. 교실 투사에는 쓰지 않는다. */
+/* :where로 우선순위를 낮춰 숫자·꼬리표처럼 따로 크기를 정한 문구는 건드리지 않는다. */
+.page:where(.k-dense) p{font-size:30px}
+.page.k-dense h2{font-size:50px}
+.page.k-dense .k-card h3{font-size:40px}
+.page.k-dense .k-step p:not(.k-num){font-size:34px}
+.page.k-dense td{font-size:30px}
+.page.k-dense th{font-size:26px}
+.page.k-dense .k-answer .k-label{font-size:48px}
+.page.k-dense :is(.l-stat-label,.l-role){font-size:30px}
+.page.k-dense :is(.l-node,.l-fig)>p:not(.l-symbol,.l-cap){font-size:28px}
+.page.k-dense :is(.l-event,.l-stage) p:not(.l-when,.k-num){font-size:30px}

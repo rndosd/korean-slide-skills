@@ -1,0 +1,20 @@
+<aside class="inspector" aria-label="상세 속성">
+ <div class="panel-heading"><h2 id="item-name">상세 설정</h2><button id="close-properties" class="icon" type="button" aria-label="상세 설정 닫기">×</button></div>
+ <p class="help" id="empty">캔버스에서 문구나 사진을 선택하세요. 여러 항목은 Shift+클릭 또는 영역 선택으로 함께 선택합니다.</p>
+ <div id="text-controls" hidden><h3>글자 조판</h3><div class="pair"><div><label for="line">행간</label><input id="line" type="number" min="1" max="2.2" step="0.05"></div><div><label for="space">자간</label><input id="space" type="number" min="-4" max="10" step="0.5"></div></div><p class="help">문구는 캔버스에서 직접 입력합니다. Enter 줄바꿈 · Esc 완료</p></div>
+ <div id="image-controls" hidden><h3>사진</h3><label for="photo-file">사진 교체 · PNG/JPG/WebP</label><input id="photo-file" type="file" accept="image/png,image/jpeg,image/webp"><label for="crop">사진 크롭 위치</label><input id="crop" type="range" min="0" max="100" value="50"><p class="help">틀 크기를 바꾸면 사진 비율은 유지하며 잘립니다.</p></div>
+ <div id="multi-controls" hidden><h3>함께 편집</h3><p class="help">선택한 항목을 드래그하거나 방향키로 함께 옮깁니다. 크기는 항목별로 조절하세요.</p></div>
+<section id="animation-controls" hidden>
+<h3>선택한 항목</h3><p id="animation-target" class="animation-target">문구나 그림을 선택하세요.</p>
+<label for="animation-scope">적용 대상</label><select id="animation-scope"><option value="group">현재 묶음</option><option value="element">선택 개체만</option></select>
+<label for="animation-effect">효과</label><select id="animation-effect"><option value="none">없음</option><option value="appear">나타내기</option><option value="fade-in">페이드</option><option value="fly-in">날아오기</option><option value="zoom-in">확대</option><option value="pulse">강조</option></select>
+<label for="animation-start">시작</label><select id="animation-start"><option value="click">클릭할 때</option><option value="with">이전 효과와 함께</option><option value="after">이전 효과 다음에</option></select>
+<div class="pair"><div><label for="animation-order">순서</label><input id="animation-order" type="number" min="1" max="9999" step="1" value="1"></div><div><label for="animation-duration">지속 시간(초)</label><input id="animation-duration" type="number" min="0.01" max="60" step="0.05" value="0.24"></div></div>
+<div class="animation-action-row"><button id="animation-apply" type="button" disabled>설정 적용</button><button id="animation-remove" type="button" disabled>없음 · 제거</button></div>
+<p class="help">현재 묶음은 카드 등 함께 나타나는 항목입니다. 선택 개체만 지정하면 문구·그림 하나에 적용합니다.</p>
+<h3>이 장의 애니메이션</h3><div id="animation-list" class="animation-list"></div><p id="animation-empty" class="help">이 장에는 애니메이션이 없습니다.</p>
+<div class="animation-action-row"><button id="animation-earlier" type="button" disabled>↑ 앞 순서로</button><button id="animation-later" type="button" disabled>↓ 뒤 순서로</button></div>
+</section>
+ <p id="object-size" class="dimension"></p><button id="reset-item" type="button" hidden>선택 항목 원래대로</button>
+ <div class="sub"><h3>저장</h3><p id="draft-note">변경 내용은 이 브라우저에 자동 임시 저장됩니다.</p><p>다른 기기로 옮기거나 파일로 보관하려면 <strong>HTML로 저장</strong>을 사용하세요.</p></div><p id="warning" role="status"></p>
+</aside>

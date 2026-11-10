@@ -1,0 +1,41 @@
+/* 붙임쪽지(sticky): 수업 활동용 디자인 테마. beautiful-html-templates의 Scatterbrain(MIT, Zara Zhang)에서 생김새를 참고해 새로 그렸다.
+   베이지 책상 바탕, 살짝 기운 파스텔 붙임쪽지 카드와 반투명 테이프, 손글씨 꼬리표.
+   한글: 제목 도현·꼬리표 감자꽃(손글씨, 개구보다 글자 몸통이 커서 멀리서 읽힌다)·본문 프리텐다드. 손글씨는 짧은 꼬리표에만 쓴다(긴 문장은 읽기 어렵다). */
+.page{--bg:#ece4d6;--bg-alt:#fff3b0;--ink:#2d2a26;--ink-soft:#5b544c;--line:#2d2a26;--accent:#9a3f12;--focus:#a5d8ff;--on-focus:#2d2a26;--answer:#b2f2bb;--on-answer:#2d2a26;--highlight:#ffc9c9;--dark-bg:#4a4038;--dark-alt:#5e5248;--dark-ink:#fbf6ee;--dark-soft:#ffe066;--font-title:'Do Hyeon',sans-serif;--title-weight:400;--font-body:'Pretendard',sans-serif;--font-hand:'Gamja Flower','Pretendard',sans-serif}
+.page{background:radial-gradient(ellipse at 30% 20%,#f5efe4 0,var(--bg) 70%)}
+/* Handwriting runs larger and darker than the body text so it reads from the back row. */
+.page .eyebrow,.page .k-label,.page .k-tag{font-family:var(--font-hand);font-size:42px;line-height:1.15;color:#3a2a1c}
+.page .k-side .k-tag{font-size:38px}
+.page .k-exit .k-label{font-size:40px}
+.page .eyebrow{color:var(--accent)}
+.page :is(.k-card,.k-step,.k-side,.k-line,.l-stage,.l-agenda>div,.l-stat,.k-exit,.k-answer),.page.dark :is(.k-card,.k-step,.k-side){position:relative;background:var(--bg-alt);color:var(--ink);border:0;border-radius:3px;box-shadow:0 10px 18px rgba(60,40,20,.18)}
+.page :is(.k-card,.k-step,.k-side,.l-stage,.l-stat,.k-answer,.k-exit)::before{content:'';position:absolute;left:50%;top:-12px;width:90px;height:24px;margin-left:-45px;background:rgba(255,255,255,.55);box-shadow:0 1px 2px rgba(0,0,0,.08);transform:rotate(-2deg)}
+.page :is(.k-card,.l-stage,.l-stat):nth-child(odd){transform:rotate(-1.2deg)}
+.page :is(.k-card,.l-stage,.l-stat):nth-child(even){transform:rotate(1deg)}
+.page :is(.k-card,.k-step,.l-stage,.l-stat):nth-child(5n+1){background:#fff3b0}
+.page :is(.k-card,.k-step,.l-stage,.l-stat):nth-child(5n+2){background:#d6ecff}
+.page :is(.k-card,.k-step,.l-stage,.l-stat):nth-child(5n+3){background:#ffd9d9}
+.page :is(.k-card,.k-step,.l-stage,.l-stat):nth-child(5n+4){background:#d3f5d8}
+.page :is(.k-card,.k-step,.l-stage,.l-stat):nth-child(5n){background:#e6dcff}
+.page .k-card h3,.page.dark .k-card h3,.page .k-side .k-tag{color:var(--ink)}
+.page .k-steps{gap:26px}
+.page .k-num{background:var(--ink);color:#fff3b0}
+.page .k-answer{background:var(--answer)}
+.page .k-side.k-yes{background:var(--focus)}
+.page .k-side.k-no{background:#fffdf7;color:var(--ink-soft)}
+.page .k-line{background:#fffdf7;border-left:0;padding-left:34px;background-image:repeating-linear-gradient(transparent 0 58px,#cfe1f0 58px 60px)}
+.page .k-hint{font-family:var(--font-hand);font-size:42px;color:#3a2a1c}
+.page .k-ox p{background:#fffdf7;border:0;box-shadow:0 10px 18px rgba(60,40,20,.18)}
+.page .k-ox .k-o{color:#1d6fa5}.page .k-ox .k-x{color:#b0302a}
+.page .k-chips p,.page .l-contact p{background:#fff3b0;color:var(--ink);border:0;border-radius:3px;box-shadow:0 4px 10px rgba(60,40,20,.15)}
+.page table{background:#fffdf7;box-shadow:0 10px 18px rgba(60,40,20,.18)}
+.page th{background:var(--dark-bg);color:var(--dark-ink);font-family:var(--font-hand);font-size:38px}
+.page .l-stat{border-top:0;padding:24px 28px}
+.page .l-value{color:var(--ink)}
+.page .l-bars{background:#fffdf7;padding:30px 24px 0;box-shadow:0 10px 18px rgba(60,40,20,.18)}
+.page .l-bar-fill{background:#a5d8ff}
+.page .l-bar.k-mine .l-bar-fill{background:#ffc9c9}
+.page .l-event::before{background:#e8590c;width:22px;height:22px;top:-14px;box-shadow:0 2px 3px rgba(0,0,0,.3)}
+.page .l-avatar{background:#fff3b0;color:var(--ink);box-shadow:0 8px 14px rgba(60,40,20,.2)}
+.page div.l-photo{background:#fffdf7;border:16px solid #fffdf7;border-bottom-width:56px;box-shadow:0 12px 22px rgba(60,40,20,.22);transform:rotate(-1.5deg)}
+.page .l-quote-text{font-family:var(--font-hand);font-size:66px}

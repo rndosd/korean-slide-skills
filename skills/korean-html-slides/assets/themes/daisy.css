@@ -1,0 +1,37 @@
+/* 데이지(daisy): 수업용 디자인 테마. beautiful-html-templates의 Daisy Days(MIT, Zara Zhang)에서 생김새를 참고해 새로 그렸다.
+   크림 바탕, 모서리 데이지 꽃, 검은 3px 테두리 + 6px 어긋난 그림자의 파스텔 카드.
+   한글: 제목 주아(둥근 글꼴)·본문 고운돋움, 영문식 대문자·넓은 자간 없음. */
+.page{--bg:#f5f0e6;--bg-alt:#ffffff;--ink:#2d2d2d;--ink-soft:#4f4a44;--line:#2d2d2d;--accent:#b23a37;--focus:#a8d8f0;--on-focus:#2d2d2d;--answer:#7ecdc0;--on-answer:#2d2d2d;--highlight:#fde68a;--dark-bg:#a8e6cf;--dark-alt:#ffffff;--dark-ink:#2d2d2d;--dark-soft:#7a2f2c;--font-title:'Jua',sans-serif;--title-weight:400;--font-body:'Gowun Dodum','Pretendard',sans-serif;
+ --daisy:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23fff' stroke='%232d2d2d' stroke-width='3'%3E%3Cellipse cx='50' cy='24' rx='12' ry='19'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(45 50 50)'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(90 50 50)'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(135 50 50)'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(180 50 50)'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(225 50 50)'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(270 50 50)'/%3E%3Cellipse cx='50' cy='24' rx='12' ry='19' transform='rotate(315 50 50)'/%3E%3C/g%3E%3Ccircle cx='50' cy='50' r='13' fill='%23fde68a' stroke='%232d2d2d' stroke-width='3'/%3E%3C/svg%3E");
+ --star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6l13 29 31 3-23 21 7 31-28-16-28 16 7-31L6 38l31-3z' fill='%23fde68a' stroke='%232d2d2d' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.page{background:var(--daisy) left -18px top -18px/96px no-repeat,var(--daisy) right -22px bottom -22px/120px no-repeat,var(--star) right 70px top 40px/34px no-repeat,var(--bg)}
+.page.dark{background:var(--daisy) right -20px top -20px/110px no-repeat,var(--star) left 60px bottom 50px/38px no-repeat,var(--dark-bg)}
+.page.k-cover,.page.l-section,.page.l-closing{background:var(--daisy) left -18px top -18px/110px no-repeat,var(--daisy) right -24px bottom -24px/140px no-repeat,var(--star) right 120px top 60px/40px no-repeat,var(--bg)}
+.page.k-cover,.page.l-section,.page.l-closing,.page.l-quote{align-items:center;text-align:center}
+.page.k-cover h1,.page.l-section h1,.page.l-closing h1{font-size:84px}
+.page .eyebrow{color:var(--accent)}
+.page :is(.k-card,.k-step,.k-side,.k-line,.l-stage,.l-agenda>div,.l-stat,.k-exit),.page.dark :is(.k-card,.k-step,.k-side){background:var(--bg-alt);border:3px solid var(--line);border-radius:18px;box-shadow:6px 6px 0 var(--line)}
+.page .k-step:nth-child(4n+1),.page .k-card:nth-child(4n+1),.page .l-stage:nth-child(4n+1){background:#fde3ea}
+.page .k-step:nth-child(4n+2),.page .k-card:nth-child(4n+2),.page .l-stage:nth-child(4n+2){background:#dff3ea}
+.page .k-step:nth-child(4n+3),.page .k-card:nth-child(4n+3),.page .l-stage:nth-child(4n+3){background:#e9ddf5}
+.page .k-step:nth-child(4n),.page .k-card:nth-child(4n),.page .l-stage:nth-child(4n){background:#fff1c9}
+.page .k-card h3,.page.dark .k-card h3{color:var(--ink)}
+.page .k-num{background:var(--highlight);color:var(--ink);border:3px solid var(--line)}
+.page .k-answer{border:3px solid var(--line);border-radius:18px;box-shadow:6px 6px 0 var(--line)}
+.page .k-side.k-yes{background:var(--focus);color:var(--ink)}
+.page .k-side.k-no{border-style:dashed;box-shadow:none;color:var(--ink-soft)}
+.page .k-line{border-left:3px solid var(--line)}
+.page .k-ox p{border:4px solid var(--line);box-shadow:6px 6px 0 var(--line)}
+.page .k-ox .k-o{color:#1d6fa5}.page .k-ox .k-x{color:var(--accent)}
+.page .k-chips p,.page .l-contact p{background:var(--bg-alt);border:3px solid var(--line);border-radius:999px}
+.page table{border:3px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:6px 6px 0 var(--line);border-collapse:separate;border-spacing:0}
+.page th{background:var(--highlight);color:var(--ink)}
+.page :is(th,td){border-bottom:2px solid var(--line)}
+.page .l-stat{border-top:3px solid var(--line);padding:22px 26px}
+.page .l-value{color:var(--ink)}
+.page .l-bar-fill{border:3px solid var(--line);border-bottom:0;background:var(--focus)}
+.page .l-bar.k-mine .l-bar-fill{background:#f7c8d4}
+.page .l-event::before{border:3px solid var(--line);background:var(--highlight)}
+.page .l-avatar{background:var(--highlight);color:var(--ink);border:3px solid var(--line);box-shadow:4px 4px 0 var(--line)}
+.page div.l-photo{border:3px solid var(--line);box-shadow:6px 6px 0 var(--line);background:#dff3ea}
+.page .l-stage:not(:last-child)::after{border-left-color:var(--line)}

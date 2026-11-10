@@ -1,0 +1,23 @@
+korean-slide-skills
+Copyright 2026 korean-slide-skills contributors
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This package includes third-party work under its own terms:
+
+Viewer (skills/korean-html-slides/assets/deck-stage.js)
+  Based on baoyu-design by Jim Liu, https://github.com/JimLiu/baoyu-design
+  MIT License, Copyright (c) 2026 Jim Liu. Full text:
+  skills/korean-html-slides/assets/licenses/baoyu-MIT.txt
+
+Design themes daisy, sticky, block, blueline, forest, poster
+  Colour schemes and looks adapted from beautiful-html-templates by Zara Zhang,
+  https://github.com/zarazhangrui/beautiful-html-templates
+  MIT License, Copyright (c) 2026 Zara Zhang. Full text:
+  skills/korean-html-slides/assets/licenses/beautiful-html-templates-MIT.txt
+
+Fonts (skills/korean-html-slides/assets/fonts)
+  Pretendard and 13 Korean fonts from Google Fonts, each under the
+  SIL Open Font License 1.1. Sources, weights and hashes are listed in
+  manifest.json; each licence text is the *-OFL.txt file beside the font.
+
+Details: skills/korean-html-slides/references/provenance.md

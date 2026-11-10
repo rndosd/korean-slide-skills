@@ -1,0 +1,7 @@
+*{box-sizing:border-box}html,body{margin:0}.baoyu-canvas{width:1440px;height:810px;transform:scale(1.3333333333);transform-origin:top left}.page{position:relative;width:1440px;height:810px;overflow:hidden;padding:62px 82px;background:#f6f0e2;color:#202e3b;font-family:'Pretendard',sans-serif}.page.dark,.page[data-theme=dark]{background:#202e3b;color:#f6f0e2}.page :is(h1,h2,h3,p){margin:0;white-space:pre-wrap;word-break:keep-all;overflow-wrap:break-word;letter-spacing:-.025em}.page :is(h4,h5,h6,li,td,th){word-break:keep-all;overflow-wrap:break-word}.page h1{font-size:72px;line-height:1.4;font-weight:700}.page h2{font-size:48px;line-height:1.4;font-weight:700}.page h3{font-size:30px;line-height:1.5}.page p{font-size:26px;line-height:1.65}.page .eyebrow{font-size:18px;letter-spacing:.04em;margin-bottom:25px}.page .lead{margin-top:20px}.page footer{position:absolute;left:82px;right:82px;bottom:48px;display:flex;justify-content:space-between;gap:20px;border-top:1px solid currentColor;padding-top:15px}.page footer p{font-size:16px}
+
+
+/* Explicit spacing survives wrappers added for click animations. */
+.page .content-stack{display:grid;gap:var(--content-gap,48px)}
+.page .content-group{display:grid;gap:var(--group-gap,12px)}
+.page .content-group>:is(h3,p){margin:0}

@@ -1,0 +1,2 @@
+﻿/* 밝은 저학년: 흰 바탕에 또렷한 원색 강조, 둥근 제목 글꼴. */
+.page{--bg:#fffaf0;--bg-alt:#ffffff;--ink:#2b2d42;--ink-soft:#4f5368;--line:#2b2d42;--accent:#c2410c;--focus:#1d5fd1;--on-focus:#ffffff;--answer:#267a3b;--on-answer:#ffffff;--highlight:#ffe9a8;--dark-bg:#1d5fd1;--dark-alt:#174ba8;--dark-ink:#ffffff;--dark-soft:#ffe28a;--font-title:'Jua',sans-serif;--title-weight:400;--font-body:'Sunflower','Pretendard',sans-serif}

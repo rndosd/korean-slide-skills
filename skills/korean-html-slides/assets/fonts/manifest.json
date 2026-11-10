@@ -1,0 +1,142 @@
+[
+  {
+    "family": "Pretendard",
+    "label": "프리텐다드",
+    "category": "본문·고딕",
+    "weight": "45 920",
+    "webfont": "PretendardVariable.woff2",
+    "license": "pretendard-OFL.txt",
+    "source": "https://github.com/orioncactus/pretendard",
+    "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4"
+  },
+  {
+    "family": "Nanum Myeongjo",
+    "label": "나눔명조",
+    "category": "명조·문장",
+    "weight": "700",
+    "webfont": "NanumMyeongjo-Bold.woff2",
+    "license": "nanummyeongjo-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/nanummyeongjo",
+    "sha256": "5f416ecdb29b93d05a42d892b46d697642126fa36d034f8d4cafe67d93cdfff1"
+  },
+  {
+    "family": "Black Han Sans",
+    "label": "검은고딕",
+    "category": "제목·포스터",
+    "weight": "400",
+    "webfont": "BlackHanSans-Regular.woff2",
+    "license": "blackhansans-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/blackhansans",
+    "sha256": "0802f542728811035952b97abc89240f18195ed78889e9e338a63d759115deb9"
+  },
+  {
+    "family": "Do Hyeon",
+    "label": "도현",
+    "category": "제목·포스터",
+    "weight": "400",
+    "webfont": "DoHyeon-Regular.woff2",
+    "license": "dohyeon-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/dohyeon",
+    "sha256": "d7515d7714d968207d90609325eacd6322a96c112241741868c85e69bf9a4729"
+  },
+  {
+    "family": "Gowun Batang",
+    "label": "고운바탕",
+    "category": "명조·문장",
+    "weight": "700",
+    "webfont": "GowunBatang-Bold.woff2",
+    "license": "gowunbatang-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gowunbatang",
+    "sha256": "32c348ff1a963fc9a42018ef653223692ca0bbe13873918427495710977339d3"
+  },
+  {
+    "family": "Jua",
+    "label": "주아",
+    "category": "제목·포스터",
+    "weight": "400",
+    "webfont": "Jua-Regular.woff2",
+    "license": "jua-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/jua",
+    "sha256": "b38c27a9ae0443f3fbc9cb5d2ea78507f85bda7f21c020c9dd67ea5c74fad866"
+  },
+  {
+    "family": "Dongle",
+    "label": "동글",
+    "category": "제목·포스터",
+    "weight": "400",
+    "webfont": "Dongle-Regular.woff2",
+    "license": "dongle-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/dongle",
+    "sha256": "7ed1a247e90634cd28c434ba6745d5809b9e1cdf7200bafd743ad9fbc01dde01"
+  },
+  {
+    "family": "Yeon Sung",
+    "label": "연성",
+    "category": "손글씨",
+    "weight": "400",
+    "webfont": "YeonSung-Regular.woff2",
+    "license": "yeonsung-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/yeonsung",
+    "sha256": "2fb6643ce1c2bdec3fa5bcd4a08e78c1d09521bfbcc6906f5d9822e4a02cb461"
+  },
+  {
+    "family": "Song Myung",
+    "label": "송명",
+    "category": "명조·문장",
+    "weight": "400",
+    "webfont": "SongMyung-Regular.woff2",
+    "license": "songmyung-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/songmyung",
+    "sha256": "64e4a17a2b6cfa2956b5b69a308bb29979b685bcbbbdc7403ae8458795bbcede"
+  },
+  {
+    "family": "Gamja Flower",
+    "label": "감자꽃",
+    "category": "손글씨",
+    "weight": "400",
+    "webfont": "GamjaFlower-Regular.woff2",
+    "license": "gamjaflower-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gamjaflower",
+    "sha256": "4fdbe5c5f9ede0032119bcefc72eb0add755a43fcf8e882168bb0ffd7c6276eb"
+  },
+  {
+    "family": "Gothic A1",
+    "label": "고딕 A1",
+    "category": "본문·고딕",
+    "weight": "400",
+    "webfont": "GothicA1-Regular.woff2",
+    "license": "gothica1-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gothica1",
+    "sha256": "e421e94c632da95fbeb3b5e06c9fb4154ef2ff73a4654679cce3a1b69cbd242d"
+  },
+  {
+    "family": "Gowun Dodum",
+    "label": "고운돋움",
+    "category": "본문·고딕",
+    "weight": "400",
+    "webfont": "GowunDodum-Regular.woff2",
+    "license": "gowundodum-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gowundodum",
+    "sha256": "86c2331fe81f075de39d0add0afb9656fe14bbcae7c06fb08fd69414bb436d19"
+  },
+  {
+    "family": "Gaegu",
+    "label": "개구",
+    "category": "손글씨",
+    "weight": "400",
+    "webfont": "Gaegu-Regular.woff2",
+    "license": "gaegu-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/gaegu",
+    "sha256": "e617e980e7b0cdb394b86bb1c1e22eced106bb1fc90a498290e0ae3914b49e96"
+  },
+  {
+    "family": "Sunflower",
+    "label": "해바라기",
+    "category": "본문·고딕",
+    "weight": "500",
+    "webfont": "Sunflower-Medium.woff2",
+    "license": "sunflower-OFL.txt",
+    "source": "https://github.com/google/fonts/tree/main/ofl/sunflower",
+    "sha256": "dc4e8eac79408b1ec0ef5d9971a5ee35982441b1b399a8de16654d8e3d5642f0"
+  }
+]

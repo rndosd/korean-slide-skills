@@ -1,0 +1,2 @@
+/* 칠판: 짙은 초록 바탕에 분필 색. 모든 장이 어두운 장이다. */
+.page{--bg:#1f3a33;--bg-alt:#2a4a41;--ink:#f3efe2;--ink-soft:#c9d6cf;--line:#c9d6cf;--accent:#f4d35e;--focus:#8ecae6;--on-focus:#14262a;--answer:#f4a261;--on-answer:#1f2a24;--highlight:#3b5e52;--dark-bg:#152a24;--dark-alt:#22403a;--dark-ink:#f3efe2;--dark-soft:#f4d35e;--font-title:'Do Hyeon',sans-serif;--title-weight:400;--font-body:'Pretendard',sans-serif}

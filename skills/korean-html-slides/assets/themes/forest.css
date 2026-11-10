@@ -1,0 +1,43 @@
+/* 숲(forest): 학부모 설명회·학교 소개용 디자인 테마. beautiful-html-templates의 Editorial Forest(MIT, Zara Zhang)에서 생김새를 참고해 새로 그렸다.
+   짙은 숲 초록·먼지 낀 분홍·따뜻한 크림 세 색, 바탕체 제목, 가는 선과 작은 꼬리표.
+   한글: 제목 고운바탕(굵게)·본문 프리텐다드. 영문 고정폭 대문자 꼬리표 대신 작은 굵은 한글 꼬리표. */
+.page{--bg:#efe7d4;--bg-alt:#f7f1e3;--ink:#1a1a17;--ink-soft:#4a4a40;--line:#2e4a2a;--accent:#2e4a2a;--focus:#2e4a2a;--on-focus:#efe7d4;--answer:#e89cb1;--on-answer:#1a1a17;--highlight:#f2d3dc;--dark-bg:#2e4a2a;--dark-alt:#3c5c37;--dark-ink:#efe7d4;--dark-soft:#e89cb1;--font-title:'Gowun Batang',serif;--title-weight:700;--font-body:'Pretendard',sans-serif}
+.page :is(h1,h2,.k-question,.k-def,.l-quote-text){letter-spacing:-.04em}
+.page.dark h1{color:var(--dark-soft)}
+.page.k-cover h1,.page.l-section h1{font-size:92px;line-height:1.2}
+.page .eyebrow{font-weight:700;font-size:24px;color:var(--accent)}
+.page.dark .eyebrow{color:var(--dark-soft)}
+.page.dark{box-shadow:inset 0 0 0 28px var(--dark-bg),inset 0 0 0 30px #efe7d455}
+.page :is(.k-card,.k-step,.k-side,.l-stage,.l-stat,.k-exit),.page.dark :is(.k-card,.k-step,.k-side){border:0;border-radius:2px;box-shadow:none}
+.page .k-card,.page .l-stage{background:var(--dark-bg);color:var(--dark-ink)}
+.page .k-card:nth-child(even),.page .l-stage:nth-child(even){background:var(--answer);color:var(--ink)}
+.page .k-card h3,.page .l-stage h3{color:inherit;font-weight:700}
+.page.dark .k-card,.page.dark .k-card:nth-child(even){background:var(--dark-alt);color:var(--dark-ink)}
+.page.dark .k-card h3{color:var(--dark-soft)}
+.page .k-step{background:transparent;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0}
+.page .k-num{background:transparent;color:var(--accent);border:2px solid var(--accent);font-family:var(--font-title);font-weight:700}
+.page .l-stage .k-num{color:inherit;border-color:currentColor}
+.page .k-answer{border-radius:2px}
+.page .k-side.k-yes{background:var(--dark-bg);color:var(--dark-ink)}
+.page .k-side.k-no{background:transparent;border:2px solid var(--line);color:var(--ink-soft)}
+.page .k-line{background:transparent;border-left:0;border-bottom:2px solid var(--line);border-radius:0;padding-left:0}
+.page .k-ox p{border:3px solid var(--line);background:transparent;font-family:var(--font-title)}
+.page .k-ox .k-o{color:var(--accent)}.page .k-ox .k-x{color:#9c3b55}
+.page .k-chips p,.page .l-contact p{background:transparent;border:1.5px solid currentColor;border-radius:999px}
+.page th{background:transparent;color:var(--accent);border-bottom:2px solid var(--line);font-weight:700}
+.page td{border-bottom:1px solid #2e4a2a55}
+.page tr.k-mine td{background:var(--highlight)}
+.page .l-stat{border-top:1px solid var(--line)}
+.page .l-value{font-weight:700;color:var(--accent)}
+.page .l-bars{border-bottom:1px solid var(--line)}
+.page .l-bar-fill{background:#d9cfb6;border-radius:0}
+.page .l-bar.k-mine .l-bar-fill{background:var(--answer)}
+.page .l-bar .bar-value{font-family:var(--font-title)}
+.page .l-timeline{border-top:1px solid var(--line)}
+.page .l-event::before{background:var(--bg);border:2px solid var(--accent);width:22px;height:22px;top:-12px}
+.page .l-event.k-mine::before{background:var(--answer)}
+.page .l-agenda>div{border-bottom:1px solid var(--line)}
+.page .l-stage:not(:last-child)::after{border-left-color:var(--answer)}
+.page .l-avatar{background:var(--dark-bg);color:var(--dark-soft);font-family:var(--font-title)}
+.page div.l-photo{background:var(--dark-bg);border-radius:2px}
+.page div.l-photo p{color:var(--dark-ink)}

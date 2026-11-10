@@ -1,0 +1,43 @@
+/* 파란 선(blueline): 연수·업무 보고용 디자인 테마. beautiful-html-templates의 Blue Professional(MIT, Zara Zhang)에서 생김새를 참고해 새로 그렸다.
+   따뜻한 크림 종이, 코발트 파랑 한 색, 장식 없이 가는 선과 넓은 여백.
+   한글: 프리텐다드 하나로 굵기만 나눈다. 제목은 영문보다 한 단계 작게, 자간은 기본값 가까이. */
+.page{--bg:#fdfae7;--bg-alt:#fffdf2;--ink:#111111;--ink-soft:#555555;--line:#d9d4bd;--accent:#1e2bfa;--focus:#1e2bfa;--on-focus:#ffffff;--answer:#1e2bfa;--on-answer:#ffffff;--highlight:#e8eafe;--dark-bg:#1e2bfa;--dark-alt:#3a46fb;--dark-ink:#ffffff;--dark-soft:#d6d9ff;--font-title:'Pretendard',sans-serif;--title-weight:700;--font-body:'Pretendard',sans-serif}
+.page :is(h1,h2){letter-spacing:-.03em}
+.page h2{font-size:54px}
+.page h2::before{content:'';display:block;width:56px;height:5px;background:var(--accent);margin-bottom:22px}
+.page.k-cover,.page.l-section{background:linear-gradient(105deg,var(--bg) 0 64%,#ecebe4 64% 100%)}
+.page.dark.k-cover,.page.dark.l-section{background:linear-gradient(105deg,var(--bg) 0 64%,#ecebe4 64% 100%);color:var(--ink)}
+.page.dark.k-cover :is(.k-sub,.k-meta),.page.dark.l-section .k-sub{color:var(--ink-soft)}
+.page.dark.k-cover .eyebrow{color:var(--accent)}
+.page.l-section .l-section-num{color:var(--accent);font-size:120px}
+.page :is(.k-card,.k-step,.k-side,.l-stage,.l-stat,.k-exit),.page.dark :is(.k-card,.k-step){background:transparent;border:0;border-top:2px solid var(--line);border-radius:0;box-shadow:none;padding-left:0;padding-right:0}
+.page.dark .k-card{border-top-color:var(--dark-alt)}
+.page .k-step{padding:16px 0}
+.page .k-card h3,.page .l-stage h3{color:var(--accent);font-weight:700}
+.page.dark .k-card h3{color:var(--dark-soft)}
+.page .k-num{width:56px;height:56px;font-size:30px;background:var(--accent);color:#fff}
+.page .k-answer{border-radius:4px}
+.page .k-side.k-yes{border-top:6px solid var(--accent);background:var(--highlight);color:var(--ink);padding:28px 32px}
+.page .k-side.k-no{border:0;border-top:6px solid var(--line);background:transparent;padding:28px 0}
+.page .k-line{background:transparent;border-left:0;border-bottom:2px solid var(--accent);border-radius:0;padding-left:0}
+.page .k-ox p{border:2px solid var(--line);background:var(--bg-alt)}
+.page .k-ox .k-o{color:var(--accent)}.page .k-ox .k-x{color:#c2410c}
+.page .k-chips p{background:var(--highlight);border-radius:4px}
+.page .l-contact p{border-radius:4px}
+.page th{background:transparent;color:var(--accent);border-bottom:3px solid var(--accent);font-weight:700}
+.page :is(th,td){border-bottom-color:var(--line)}
+.page tr.k-mine td{background:var(--highlight)}
+.page .l-stat{border-top:3px solid var(--accent)}
+.page .l-value{font-weight:800}
+.page .l-bars{border-bottom:2px solid var(--line)}
+.page .l-bar-fill{border-radius:2px 2px 0 0;max-width:110px;background:#9aa0fd}
+.page .l-bar.k-mine .l-bar-fill{background:var(--accent)}
+.page .l-timeline{border-top:2px solid var(--line)}
+.page .l-event::before{width:20px;height:20px;top:-11px;background:var(--accent)}
+.page .l-agenda>div{border-bottom-color:var(--line)}
+.page .l-stage:not(:last-child)::after{border-left-color:var(--accent)}
+.page .l-avatar{background:var(--highlight);color:var(--accent)}
+.page div.l-photo{background:#ecebe4;border-radius:2px}
+.page.dark.l-quote .l-quote-text{font-weight:700}
+
+.page:not(.dark) :is(.k-card,.l-stage).k-mine{background:transparent;outline:0;border-top-color:var(--accent);box-shadow:inset 0 4px 0 var(--accent)}

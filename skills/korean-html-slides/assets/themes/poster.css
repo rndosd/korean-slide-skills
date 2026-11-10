@@ -1,0 +1,51 @@
+/* 포스터(poster): 학생 발표 대회·행사 개회용 디자인 테마. beautiful-html-templates의 People's Platform(MIT, Zara Zhang)에서 생김새를 참고해 새로 그렸다.
+   코발트 파랑·신호 주황·경고 빨강·크림의 포스터 색, 그림자 겹친 굵은 제목, 굵은 테두리 띠.
+   한글: 제목 검은고딕(+빨강 그림자)·꼬리표 연성(붓 느낌)·본문 프리텐다드. 영문식 대문자 꼬리표는 쓰지 않는다. */
+.page{--bg:#f4e9d6;--bg-alt:#fffaf0;--ink:#0e0e14;--ink-soft:#3e3a45;--line:#0e0e14;--accent:#2c2cdc;--focus:#2c2cdc;--on-focus:#fffaf0;--answer:#f2a03a;--on-answer:#0e0e14;--highlight:#f8d9a6;--dark-bg:#2c2cdc;--dark-alt:#3d3de6;--dark-ink:#fffaf0;--dark-soft:#f2a03a;--font-title:'Black Han Sans',sans-serif;--title-weight:400;--font-body:'Pretendard',sans-serif;--font-brush:'Yeon Sung','Pretendard',sans-serif}
+/* Hangul has many strokes: the offset shadow only on large titles, plain colour on h2-size headings. */
+.page :is(h1,h2){color:var(--accent)}
+.page h1{text-shadow:4px 4px 0 #e83a2a}
+.page.dark :is(h1,h2,.l-section-num){color:var(--answer)}
+.page.dark :is(h1,.l-section-num){text-shadow:5px 5px 0 #e83a2a}
+.page.dark{box-shadow:inset 0 0 0 26px var(--dark-bg),inset 0 0 0 29px var(--dark-ink)}
+.page.k-cover h1,.page.l-section h1,.page.l-closing h1{font-size:104px;line-height:1.15}
+.page .eyebrow{font-family:var(--font-brush);font-size:36px;color:#c22f21}
+.page.dark .eyebrow{color:var(--dark-ink)}
+.page .k-sub{font-family:var(--font-brush)}
+.page :is(.k-card,.k-step,.k-side,.l-stage,.l-stat,.k-exit,.k-answer,.k-line),.page.dark :is(.k-card,.k-step,.k-side){background:var(--bg-alt);color:var(--ink);border:3px solid var(--line);border-radius:0;box-shadow:none}
+/* 파란 칸은 순서가 아니라 .k-mine을 붙인 칸에만 쓴다(둘째 칸이 이유 없이 강조돼 보이지 않게). */
+.page:not(.dark) :is(.k-card,.l-stage,.l-stat).k-mine{background:var(--accent);color:var(--dark-ink);border-color:var(--line);outline:0}
+.page:not(.dark) :is(.k-card,.l-stage).k-mine :is(h3,p:not(.k-num)){color:var(--dark-ink)}
+.page .k-card h3,.page .l-stage h3{font-family:var(--font-title);font-weight:400;color:var(--accent)}
+.page.dark .k-card h3{color:var(--accent)}
+.page .k-num{background:transparent;color:var(--accent);font-size:56px;width:auto;height:auto;justify-content:start}
+.page:not(.dark) .l-stage.k-mine p.k-num{color:var(--answer)}
+.page.dark :is(.k-def-note,.k-think,.l-quote-by){color:var(--dark-ink)}
+.page :is(.k-step,.l-stage,.l-agenda>div) p.k-num{width:64px;font-size:52px;line-height:1}
+.page .k-answer{background:var(--answer)}
+.page .k-answer .k-label{font-family:var(--font-title);font-weight:400}
+.page .k-side.k-yes{background:var(--accent);color:var(--dark-ink)}
+.page .k-side.k-no{background:transparent;border-style:dashed;color:var(--ink-soft)}
+.page .k-ox p{border:5px solid var(--line);border-radius:0;background:var(--bg-alt)}
+.page .k-ox .k-o{color:var(--accent)}.page .k-ox .k-x{color:#e83a2a}
+.page .k-chips p,.page .l-contact p{background:var(--bg-alt);color:var(--ink);border:3px solid var(--line);border-radius:0}
+.page table{border:3px solid var(--line)}
+.page th{background:var(--accent);color:var(--dark-ink)}
+.page :is(th,td){border-bottom:3px solid var(--line)}
+.page tr.k-mine td{background:var(--answer)}
+.page .l-stat{border:3px solid var(--line);padding:20px 24px}
+.page .l-value{font-family:var(--font-title);color:var(--accent);text-shadow:3px 3px 0 var(--answer)}
+.page:not(.dark) .l-stat.k-mine .l-value{color:var(--answer);text-shadow:3px 3px 0 #e83a2a}
+.page:not(.dark) .l-stat.k-mine .l-stat-label{color:var(--dark-ink)}
+.page .l-bars{border-bottom:4px solid var(--line)}
+.page .l-bar-fill{background:var(--accent);border:3px solid var(--line);border-bottom:0;border-radius:0}
+.page .l-bar.k-mine .l-bar-fill{background:var(--answer)}
+.page .l-timeline{border-top:4px solid var(--line)}
+.page .l-event::before{background:var(--answer);border:3px solid var(--line);width:30px;height:30px;top:-17px}
+.page .l-event.k-mine::before{background:#e83a2a}
+.page .l-when{font-family:var(--font-title);font-weight:400;color:var(--accent)}
+.page .l-agenda>div{border-bottom:3px solid var(--line)}
+.page .l-stage:not(:last-child)::after{border-left-color:#e83a2a}
+.page .l-avatar{background:var(--accent);color:var(--answer);border:3px solid var(--line);border-radius:0}
+.page div.l-photo{background:var(--highlight);border:3px solid var(--line);border-radius:0}
+.page .l-quote-text{font-family:var(--font-title);font-weight:400;line-height:1.35}

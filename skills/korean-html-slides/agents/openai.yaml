@@ -1,0 +1,8 @@
+interface:
+
+  display_name: "한글 슬라이드 스튜디오"
+
+  short_description: "내용 설계부터 한글 배치·무료 글꼴·마우스 편집까지 갖춘 HTML 발표 자료 제작"
+
+  default_prompt: "$korean-html-slides로 이 주제의 내용과 이해 흐름부터 설계하고, 편집 가능한 한국어 HTML 발표 자료로 만들어줘."
+
