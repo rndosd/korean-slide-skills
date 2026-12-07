@@ -4,19 +4,14 @@
 
 ## 원고 작성
 
-발표자가 이야기할 단위 전체에 `data-anim`을 붙인다. 세로로 이어지는 제목+설명은 `.content-stack` 안의 `.content-group`으로 감싸 그룹 사이 여백을 명시한다. 문구와 해당 설명·도형은 같은 상자에 묶고 각 리프 문구의 편집 가능 구조는 유지한다. 제목·배경·사전에 보여 줄 사진·QR은 정적으로 두어도 된다. 모든 장에 효과를 강제하지 않는다. 질문을 먼저 생각하게 하고 예시나 답을 나중에 보여 주는 곳에 우선 적용한다.
+개요에서 같은 장 안에 나중에 보여 주기로 한 묶음에 `data-anim`을 붙인다. 세로로 이어지는 제목+설명은 `.content-stack` 안의 `.content-group`으로 감싸 그룹 사이 여백을 명시한다. 문구와 해당 설명·도형은 같은 상자에 묶고 각 리프 문구의 편집 가능 구조는 유지한다. 질문과 판단에 필요한 조건은 처음 화면에 둔다. 아래 예시는 판단할 시간을 준 뒤 예시 전체를 한 클릭에 보여 준다.
 
 ```html
-<h2>이 물품은 왜 필요할까요?</h2>
-<div class="content-stack">
+<h2>공원 입구에 벤치를 두면 누구에게 도움이 될까요?</h2>
+<p>누가 언제 쓸지 짝과 이야기해요.</p>
 <div class="content-group" data-anim="fade-in" data-anim-trigger="click"
      data-anim-order="1" data-anim-duration="240">
-  <h3>주민의 필요</h3><p>누구에게 어떤 도움이 될까요?</p>
-</div>
-<div class="content-group" data-anim="fade-in" data-anim-trigger="click"
-     data-anim-order="2" data-anim-duration="240">
-  <p>생각을 나눈 뒤 예시를 확인해요.</p>
-</div>
+  <h3>답변 예시</h3><p>오래 걷기 힘든 주민이 공원에 들어가기 전에 잠깐 쉬어요.</p>
 </div>
 ```
 

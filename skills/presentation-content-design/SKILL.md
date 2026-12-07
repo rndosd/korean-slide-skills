@@ -1,6 +1,6 @@
 ---
 name: presentation-content-design
-description: Design or revise the content and explanation flow of presentations, slide decks, PPT/PPTX, or HTML slides before visual production. Use for new decks from a topic or source material, storyboarding, and feedback that the message is unclear or too dense. Pair with the requested format's production skill. Do not replan approved content for spacing, fonts, animation, or template-preservation edits. Korean triggers: 발표 구성, 발표 내용 설계, 슬라이드 흐름·순서 잡기, 스토리보드, 발표자료 기획, 내용이 장황하다·모호하다·무슨 말인지 모르겠다는 피드백.
+description: Design or revise the content and explanation flow of presentations, slide decks, PPT/PPTX, or HTML slides before visual production. Use for new decks from a topic or source material, storyboarding, and feedback that the message is unclear or too dense. Pair with the requested format's production skill. Do not replan approved content for spacing, fonts, animation, or template-preservation edits. Korean trigger phrases include 발표 구성, 발표 내용 설계, 슬라이드 흐름·순서 잡기, 스토리보드, 발표자료 기획, 내용이 장황하다·모호하다·무슨 말인지 모르겠다는 피드백.
 ---
 
 # 발표자료 내용 설계
@@ -29,7 +29,7 @@ description: Design or revise the content and explanation flow of presentations,
 1. 청중이 발표 후 이해·기억·판단·실행할 것을 정하고, 낯선 내용과 접근 조건을 파악한다. 실시간 투사·혼자 읽기·회의 토론을 구분한다.
 2. 핵심 메시지나 중심 질문과 이를 받치는 사실·사례·근거를 선택한다. 낯선 개념의 설명·구체 사례가 필요한데 추상어와 질문만 남기지 않는다. 출처, 관찰·해석·예시, 중요한 한계를 구분한다.
 3. 청중이 처음 공유할 정보와 각 내용의 전제를 확인해, 청중이 이해할 수 있는 연결과 순서를 정한다. 작성자가 아는 맥락을 청중도 안다고 가정하거나 활동·과정명을 나열한 것을 이해 흐름으로 취급하지 않는다. 순서의 출발점은 [자료 종류별 구성 틀](references/deck-types.md)에서 찾되 내용에 맞지 않으면 바꾼다. 장 수는 단계마다 고르게 나누지 않고, 청중이 낯설어하거나 판단·행동에 꼭 필요한 곳에 절반 이상을 싣는다([장 수는 내용의 무게대로 나눈다](references/deck-types.md#장-수는-내용의-무게대로-나눈다)). 장수나 카드 레이아웃을 먼저 정해 내용을 끼워 넣지 않으며 사용자가 정한 원고·순서·장수는 존중한다.
-4. 필요한 장면의 역할, 함께 볼 실제 대상·근거, 발표자가 연결할 설명, 청중이 가져갈 이해·판단을 연결한다. 이 판단은 짧은 개요나 스토리보드면 충분하다. 모든 장에 정해진 칸을 채우거나 새 문서를 만들 필요는 없다.
+4. 필요한 장면의 역할, 함께 볼 실제 대상·근거, 발표자가 연결할 설명, 청중이 가져갈 이해·판단을 연결한다. 공개 순서가 이해나 판단을 바꾸는 장에는 [제시 순서 기준](references/principles.md#장면의-역할을-실제-결과로-확인)에 따라 ‘처음 보이는 것 → 청중이 할 일 → 다음에 보여 줄 것(같은 장 또는 다음 장)’을 개요에 한 줄로 적는다. 모든 장에 정해진 칸을 채우거나 새 문서를 만들 필요는 없다.
 5. 비교·과정·구조·모습·수량·문장 해석에 맞는 표현을 고르고 화면·말·참고자료를 분담한다. ‘이 사진/표/문장이 어떤 의미를 설명하는가’를 확인한 뒤 형식별 제작에 넘긴다.
 
 ### 개요는 이 정도면 충분하다
@@ -40,9 +40,9 @@ description: Design or revise the content and explanation flow of presentations,
 끝나면: 학생이 “갖고 싶은 만큼 다 가질 수 없어서 골라야 한다”를 자기 말로 설명한다.
 출발점: 용돈이 모자랐던 경험은 있다. ‘희소성’이라는 낱말은 처음 듣는다.
 1. 질문  용돈 5,000원으로 떡볶이·만화책·색연필을 모두 살 수 있을까?  화면: 물건 셋과 가격 / 말: 짝과 30초
-2. 답    모두 사려면 9,500원, 4,500원이 모자란다.                      화면: 덧셈 한 줄(클릭 뒤 공개)
+2. 답    모두 사려면 9,500원, 4,500원이 모자란다.                      화면: 장을 넘기면 덧셈 한 줄
 3. 개념  이것이 희소성이다. 돈·시간·운동장 사례 셋.                    말: 낱말은 사례 뒤에 붙인다
-4. 확인  OX “돈이 아주 많은 사람에게는 희소성이 없다.”               가져갈 판단: 시간도 한정돼 있다
+4. 확인  OX “돈이 아주 많은 사람에게는 희소성이 없다.”               문장 먼저 → 짝과 판단 → 같은 장에 시간 예시 공개
 무게: 1·2번(질문과 답)에 시간의 절반. 3번 개념은 한 장.
 뺀 것: 기회비용의 정의(다음 차시), 교과서 쪽수.
 미확인: 떡볶이 가격이 우리 동네와 맞는지.
